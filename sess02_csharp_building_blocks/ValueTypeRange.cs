@@ -1,6 +1,4 @@
-﻿using System;
-
-namespace sess02_csharp_building_blocks
+﻿namespace sess02_csharp_building_blocks
 {
     public class ValueTypeRange
     {

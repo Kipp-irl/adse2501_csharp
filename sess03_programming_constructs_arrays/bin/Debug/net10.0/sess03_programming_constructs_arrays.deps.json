@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "sess03_programming_constructs_arrays/1.0.0": {
+        "runtime": {
+          "sess03_programming_constructs_arrays.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "sess03_programming_constructs_arrays/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

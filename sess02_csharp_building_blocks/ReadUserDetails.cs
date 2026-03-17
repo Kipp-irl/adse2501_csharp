@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace sess02_csharp_building_blocks
+﻿namespace sess02_csharp_building_blocks
 {
     /// <summary>
     /// Program to demonstrate how to read from the user and convert them to their respective values.

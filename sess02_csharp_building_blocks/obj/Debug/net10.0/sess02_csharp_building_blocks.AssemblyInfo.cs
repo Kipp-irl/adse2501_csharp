@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sess02_csharp_building_blocks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+54269a3af9258d706f4959d55d1bebc99e2cfe15")]
 [assembly: System.Reflection.AssemblyProductAttribute("sess02_csharp_building_blocks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sess02_csharp_building_blocks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

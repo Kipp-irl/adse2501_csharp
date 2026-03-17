@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>sess02_csharp_building_blocks.ReadUserDetails</StartupObject>
+    <StartupObject>sess02_csharp_building_blocks.DateTimeSpecifiers</StartupObject>
   </PropertyGroup>
 
 </Project>

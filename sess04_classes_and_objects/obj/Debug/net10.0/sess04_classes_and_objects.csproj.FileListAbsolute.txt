@@ -1,0 +1,15 @@
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\bin\Debug\net10.0\sess04_classes_and_objects.exe
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\bin\Debug\net10.0\sess04_classes_and_objects.deps.json
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\bin\Debug\net10.0\sess04_classes_and_objects.runtimeconfig.json
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\bin\Debug\net10.0\sess04_classes_and_objects.dll
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\bin\Debug\net10.0\sess04_classes_and_objects.pdb
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\sess04_classes_and_objects.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\sess04_classes_and_objects.AssemblyInfoInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\sess04_classes_and_objects.AssemblyInfo.cs
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\sess04_classes_and_objects.csproj.CoreCompileInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\sess04_classes_and_objects.sourcelink.json
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\sess04_classes_and_objects.dll
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\refint\sess04_classes_and_objects.dll
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\sess04_classes_and_objects.pdb
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\sess04_classes_and_objects.genruntimeconfig.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess04_classes_and_objects\obj\Debug\net10.0\ref\sess04_classes_and_objects.dll

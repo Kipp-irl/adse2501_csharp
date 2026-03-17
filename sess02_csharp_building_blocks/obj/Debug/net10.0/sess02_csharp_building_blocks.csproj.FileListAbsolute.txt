@@ -12,3 +12,4 @@ C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse250
 C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess02_csharp_building_blocks\obj\Debug\net10.0\sess02_csharp_building_blocks.pdb
 C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess02_csharp_building_blocks\obj\Debug\net10.0\sess02_csharp_building_blocks.genruntimeconfig.cache
 C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess02_csharp_building_blocks\obj\Debug\net10.0\ref\sess02_csharp_building_blocks.dll
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess02_csharp_building_blocks\obj\Debug\net10.0\sess02_csharp_building_blocks.sourcelink.json
