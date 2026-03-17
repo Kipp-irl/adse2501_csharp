@@ -4,7 +4,7 @@ using System.Text;
 
 namespace sess01_introduction
 {
-    internal class Class1
+    public class Class1
     {
         static void main(String[] args) {
             Console.WriteLine("Hello World");
