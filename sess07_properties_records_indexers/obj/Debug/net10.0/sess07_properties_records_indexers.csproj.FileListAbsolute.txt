@@ -1,0 +1,15 @@
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\bin\Debug\net10.0\sess07_properties_records_indexers.exe
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\bin\Debug\net10.0\sess07_properties_records_indexers.deps.json
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\bin\Debug\net10.0\sess07_properties_records_indexers.runtimeconfig.json
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\bin\Debug\net10.0\sess07_properties_records_indexers.dll
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\bin\Debug\net10.0\sess07_properties_records_indexers.pdb
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\sess07_properties_records_indexers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\sess07_properties_records_indexers.AssemblyInfoInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\sess07_properties_records_indexers.AssemblyInfo.cs
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\sess07_properties_records_indexers.csproj.CoreCompileInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\sess07_properties_records_indexers.sourcelink.json
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\sess07_properties_records_indexers.dll
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\refint\sess07_properties_records_indexers.dll
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\sess07_properties_records_indexers.pdb
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\sess07_properties_records_indexers.genruntimeconfig.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess07_properties_records_indexers\obj\Debug\net10.0\ref\sess07_properties_records_indexers.dll

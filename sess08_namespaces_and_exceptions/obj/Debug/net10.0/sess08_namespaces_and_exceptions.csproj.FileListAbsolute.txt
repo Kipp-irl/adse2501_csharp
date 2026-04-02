@@ -1,0 +1,6 @@
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess08_namespaces_and_exceptions\obj\Debug\net10.0\sess08_namespaces_and_exceptions.csproj.AssemblyReference.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess08_namespaces_and_exceptions\obj\Debug\net10.0\sess08_namespaces_and_exceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess08_namespaces_and_exceptions\obj\Debug\net10.0\sess08_namespaces_and_exceptions.AssemblyInfoInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess08_namespaces_and_exceptions\obj\Debug\net10.0\sess08_namespaces_and_exceptions.AssemblyInfo.cs
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess08_namespaces_and_exceptions\obj\Debug\net10.0\sess08_namespaces_and_exceptions.csproj.CoreCompileInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess08_namespaces_and_exceptions\obj\Debug\net10.0\sess08_namespaces_and_exceptions.sourcelink.json
