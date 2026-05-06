@@ -1,0 +1,6 @@
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess10_generics_and_iterators\obj\Debug\net10.0\sess10_generics_and_iterators.csproj.AssemblyReference.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess10_generics_and_iterators\obj\Debug\net10.0\sess10_generics_and_iterators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess10_generics_and_iterators\obj\Debug\net10.0\sess10_generics_and_iterators.AssemblyInfoInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess10_generics_and_iterators\obj\Debug\net10.0\sess10_generics_and_iterators.AssemblyInfo.cs
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess10_generics_and_iterators\obj\Debug\net10.0\sess10_generics_and_iterators.csproj.CoreCompileInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess10_generics_and_iterators\obj\Debug\net10.0\sess10_generics_and_iterators.sourcelink.json

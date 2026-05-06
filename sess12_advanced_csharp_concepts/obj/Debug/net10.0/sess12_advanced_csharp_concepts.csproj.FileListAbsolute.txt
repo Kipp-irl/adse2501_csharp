@@ -1,0 +1,5 @@
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess12_advanced_csharp_concepts\obj\Debug\net10.0\sess12_advanced_csharp_concepts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess12_advanced_csharp_concepts\obj\Debug\net10.0\sess12_advanced_csharp_concepts.AssemblyInfoInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess12_advanced_csharp_concepts\obj\Debug\net10.0\sess12_advanced_csharp_concepts.AssemblyInfo.cs
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess12_advanced_csharp_concepts\obj\Debug\net10.0\sess12_advanced_csharp_concepts.csproj.CoreCompileInputs.cache
+C:\Users\Victor\Desktop\adse2501\sem2\07_developing_applications_with_C#\adse2501\sess12_advanced_csharp_concepts\obj\Debug\net10.0\sess12_advanced_csharp_concepts.sourcelink.json
